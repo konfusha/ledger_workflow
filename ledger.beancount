@@ -1,0 +1,21 @@
+; ledger.beancount — персональный учёт (Beancount)
+; Файл создан AI-ассистентом автоматически. Формат: https://beancount.github.io/docs/
+option "title" "Личный учёт"
+option "operating_currency" "RUB"
+
+2020-01-01 open Assets:Bank:Main RUB
+2020-01-01 open Assets:Bank:Savings RUB
+2020-01-01 open Assets:Cash RUB
+2020-01-01 open Income:Scholarship RUB
+2020-01-01 open Income:Salary RUB
+2020-01-01 open Income:Other RUB
+2020-01-01 open Expenses:Cafe RUB
+2020-01-01 open Expenses:Groceries RUB
+2020-01-01 open Expenses:Transport RUB
+2020-01-01 open Expenses:Education RUB
+2020-01-01 open Expenses:Entertainment RUB
+2020-01-01 open Expenses:Health RUB
+2020-01-01 open Expenses:Housing RUB
+2020-01-01 open Expenses:Shopping RUB
+2020-01-01 open Expenses:Other RUB
+2020-01-01 open Equity:Opening-Balances RUB
