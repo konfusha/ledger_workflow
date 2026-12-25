@@ -23,3 +23,7 @@ option "operating_currency" "RUB"
 2026-12-25 * "Инвитро" "Оплата анализов"
   Expenses:Health    1590.00 RUB
   Assets:Bank:Main
+
+2026-12-25 * "Макдональдс" "Шедевро-бургер"
+  Expenses:Cafe    289.00 RUB
+  Assets:Bank:Main
