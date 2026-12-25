@@ -27,3 +27,7 @@ option "operating_currency" "RUB"
 2026-12-25 * "Макдональдс" "Шедевро-бургер"
   Expenses:Cafe    289.00 RUB
   Assets:Bank:Main
+
+2026-12-23 * "МТС" "Оплата мобильной связи"
+  Expenses:Housing    199.90 RUB
+  Assets:Bank:Main
