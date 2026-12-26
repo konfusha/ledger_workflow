@@ -33,7 +33,7 @@ option "operating_currency" "RUB"
   Assets:Bank:Main
 
 2026-12-25 * "МТС" "Оплата мобильной связи"
-  Expenses:Housing    785.00 RUB
+  Expenses:Housing    450.00 RUB
   Assets:Bank:Main
 
 2023-05-02 * "DNS" "Покупка техники"
