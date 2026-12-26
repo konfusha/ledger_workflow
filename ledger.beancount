@@ -35,3 +35,7 @@ option "operating_currency" "RUB"
 2023-05-02 * "DNS" "Покупка техники"
   Expenses:Shopping    4199.00 RUB
   Assets:Bank:Main
+
+2026-12-26 * "Метро" "Шаурма"
+  Expenses:Cafe    340.00 RUB
+  Assets:Bank:Main
