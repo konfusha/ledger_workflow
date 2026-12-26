@@ -1,0 +1,25 @@
+# Зависимости и артефакты сборки
+node_modules/
+dist/
+coverage/
+.wrangler/
+*.tsbuildinfo
+
+# Секреты и локальная конфигурация (шаблон .env.example хранится в репозитории)
+.dev.vars
+.env
+.env.*
+!.env.example
+
+# Логи и служебные файлы ОС/IDE
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.obsidian/
+
+# Материалы для сдачи и черновики (в репозиторий не входят)
+submission_docs/
+demo_media/
+*.odp

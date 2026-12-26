@@ -1,0 +1,42 @@
+; ledger.beancount — пример стартового журнала для демонстрации и тестов.
+; Скопируйте файл в приватный GitHub-репозиторий как ledger.beancount
+; (или создайте его через веб-интерфейс GitHub) до первого запуска бота.
+;
+; Формат: Beancount 2.x / 3.x. Счета должны быть объявлены директивой open
+; раньше даты первой операции. Все суммы — в RUB (operating_currency).
+option "title" "Личный учёт студента ИТМО"
+option "operating_currency" "RUB"
+
+2020-01-01 open Assets:Bank:Main RUB
+2020-01-01 open Assets:Bank:Savings RUB
+2020-01-01 open Assets:Cash RUB
+2020-01-01 open Income:Scholarship RUB
+2020-01-01 open Income:Salary RUB
+2020-01-01 open Income:Other RUB
+2020-01-01 open Expenses:Cafe RUB
+2020-01-01 open Expenses:Groceries RUB
+2020-01-01 open Expenses:Transport RUB
+2020-01-01 open Expenses:Education RUB
+2020-01-01 open Expenses:Entertainment RUB
+2020-01-01 open Expenses:Health RUB
+2020-01-01 open Expenses:Housing RUB
+2020-01-01 open Expenses:Shopping RUB
+2020-01-01 open Expenses:Other RUB
+2020-01-01 open Equity:Opening-Balances RUB
+
+2026-12-01 * "Начальный остаток" "Перенос остатков на старт учёта"
+  Assets:Bank:Main    25000.00 RUB
+  Assets:Cash          3000.00 RUB
+  Equity:Opening-Balances
+
+2026-12-01 * "ИТМО" "Стипендия за ноябрь"
+  Assets:Bank:Main    4500.00 RUB
+  Income:Scholarship
+
+2026-12-03 * "ВкусВилл" "Продукты на неделю"
+  Expenses:Groceries    1280.50 RUB
+  Assets:Bank:Main
+
+2026-12-05 * "ИТМО" "Кофе в кампусе"
+  Expenses:Cafe    220.00 RUB
+  Assets:Cash

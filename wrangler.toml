@@ -1,0 +1,52 @@
+#:schema node_modules/wrangler/config-schema.json
+# Cloudflare Worker «AI-ассистент для персонального учёта Beancount через Telegram».
+# В этом файле НЕТ секретов: токены, ключи и ID задаются через `wrangler secret put`
+# (production) или через локальный `.dev.vars` (разработка, шаблон — `.env.example`).
+
+name = "beancount-ai-assistant"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Несекретные настройки по умолчанию. Любую из них можно переопределить
+# в панели Cloudflare (Settings → Variables and Secrets) или в `.dev.vars`.
+[vars]
+# --- LLM ---
+# Рабочая конфигурация для РФ без VPN: Cloudflare Workers AI через openai-compatible
+# (бесплатно 10 000 Neurons/день, модель поддерживает изображения).
+# Секреты задаются через `wrangler secret put` (НЕ записывать значения сюда):
+#   LLM_API_KEY  — API-токен Cloudflare с правом Workers AI: Read
+#   LLM_BASE_URL — https://api.cloudflare.com/client/v4/accounts/<ACCOUNT_ID>/ai/v1
+# Альтернативы:
+#   openrouter (LLM_PROVIDER = "openrouter", LLM_MODEL = "qwen/qwen2.5-vl-72b-instruct:free") — в РФ может отвечать 403;
+#   gigachat   (LLM_PROVIDER = "gigachat", LLM_MODEL = "GigaChat-2-Max").
+LLM_PROVIDER = "openai-compatible"
+LLM_MODEL = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+LLM_TIMEOUT_MS = "25000"
+LLM_MAX_ATTEMPTS = "2"
+
+# --- GitHub Contents API (хранилище ledger.beancount) ---
+GITHUB_BRANCH = "main"
+GITHUB_LEDGER_PATH = "ledger.beancount"
+GITHUB_PENDING_DIR = ".assistant"
+# GITHUB_OWNER, GITHUB_REPO и GITHUB_TOKEN задаются как секреты/переменные окружения.
+
+# --- Бизнес-правила и формат ---
+APP_TIMEZONE = "Europe/Moscow"
+CONFIRMATION_THRESHOLD = "5000"
+CONFIDENCE_THRESHOLD = "0.75"
+ALLOWED_CURRENCIES = "RUB"
+PENDING_TTL_MINUTES = "1440"
+MAX_IMAGE_MB = "8"
+
+# Секреты, которые нужно добавить перед деплоем (НЕ записывать сюда значения):
+#   npx wrangler secret put TELEGRAM_BOT_TOKEN
+#   npx wrangler secret put TELEGRAM_WEBHOOK_SECRET
+#   npx wrangler secret put ALLOWED_USER_ID
+#   npx wrangler secret put GITHUB_TOKEN
+#   npx wrangler secret put GITHUB_OWNER
+#   npx wrangler secret put GITHUB_REPO
+#   npx wrangler secret put LLM_API_KEY
+#
+# Точка входа Telegram Webhook: POST https://<worker>.<subdomain>.workers.dev/webhook
+# Проверка живости:            GET  https://<worker>.<subdomain>.workers.dev/health
