@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "a8209612973882769990c0d4",
+  "status": "pending",
+  "createdAt": "2026-12-27T08:35:00.201Z",
+  "updatedAt": "2026-12-27T08:35:00.201Z",
+  "expiresAt": "2026-12-28T08:35:00.201Z",
+  "telegramChatId": 1752622844,
+  "telegramMessageId": null,
+  "transaction": {
+    "date": "2026-12-27",
+    "payee": "Стипендия",
+    "narration": "Стипендия",
+    "type": "income",
+    "amount": 4500,
+    "currency": "RUB",
+    "source_account": "Assets:Bank:Main",
+    "target_account": "Income:Scholarship"
+  }
+}
