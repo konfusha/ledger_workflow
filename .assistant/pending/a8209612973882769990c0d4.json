@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "a8209612973882769990c0d4",
-  "status": "pending",
+  "status": "cancelled",
   "createdAt": "2026-12-27T08:35:00.201Z",
-  "updatedAt": "2026-12-27T08:35:00.201Z",
+  "updatedAt": "2026-12-27T08:35:18.043Z",
   "expiresAt": "2026-12-28T08:35:00.201Z",
   "telegramChatId": 1752622844,
   "telegramMessageId": null,
