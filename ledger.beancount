@@ -31,3 +31,7 @@ option "operating_currency" "RUB"
 2026-12-25 * "ВкусВилл" "Продукты"
   Expenses:Groceries    1240.00 RUB
   Assets:Bank:Main
+
+2026-12-27 * "Стипендия" "Стипендия"
+  Income:Scholarship    -9000.00 RUB
+  Assets:Bank:Main
