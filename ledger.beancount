@@ -35,3 +35,7 @@ option "operating_currency" "RUB"
 2026-12-27 * "Стипендия" "Стипендия"
   Income:Scholarship    -9000.00 RUB
   Assets:Bank:Main
+
+2026-12-27 * "Ашан" "Ручки и тетрадки"
+  Expenses:Shopping    7000.00 RUB
+  Assets:Bank:Main
