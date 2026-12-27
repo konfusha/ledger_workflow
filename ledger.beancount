@@ -43,3 +43,7 @@ option "operating_currency" "RUB"
 2026-12-26 * "Стипендия" "Стипендия"
   Income:Scholarship    -4500.00 RUB
   Assets:Bank:Main
+
+2026-12-27 * "Метро" "Шаурма и чай"
+  Expenses:Cafe    340.00 RUB
+  Assets:Bank:Main
